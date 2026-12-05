@@ -1,11 +1,16 @@
 {
   "payload": {
     "v": 1,
-    "issued": "2026-12-05T01:28:39Z",
+    "issued": "2026-12-05T01:36:07Z",
     "api": "https://vpn.brnvk.ru:8443",
-    "api_fallbacks": [],
+    "api_fallbacks": [
+      "https://n3.brnvk.ru:8443",
+      "https://n1.brnvk.ru:8443",
+      "https://n2.brnvk.ru:8443",
+      "https://n7.brnvk.ru:8443"
+    ],
     "min_app_version": "2.0.0",
-    "apk_url": ""
+    "apk_url": "https://brnvk.ru/dl/svoboda.apk"
   },
-  "sig": "MEYCIQClF8+9ZU0teHCBfKCwoohtE+SfN34Qi2Q6aVRewK7KbwIhAMNJFmAxmfCTY7xo/rUZSEPbtYMhaWSwUDX1fnyjyfFc"
+  "sig": "MEQCIAYWPREQEvnZw1AplbD0VNZC6HJrxD2mUG0OIt5ckAk+AiAnqwr7ndJkkaZ+FFaYH2UteEfbPnHvLK+etnHV3l7aBg=="
 }
